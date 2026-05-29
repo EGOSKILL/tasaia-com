@@ -46,7 +46,14 @@ export const ROUTING: Record<Task, Route> = {
   marketing:         { provider: 'gemini',     model: M.gFlash,    fallback: { provider: 'claude', model: M.cSonnet } },
 }
 
-const env = (k: string) => Deno.env.get(k) ?? ''
+// Agnóstico al entorno: Supabase Edge Functions (Deno) o Vercel/Node (process.env).
+const env = (k: string): string => {
+  // @ts-ignore - Deno solo existe en Supabase Edge Functions
+  if (typeof Deno !== 'undefined' && Deno?.env?.get) return Deno.env.get(k) ?? ''
+  // @ts-ignore - process solo existe en Node/Vercel
+  if (typeof process !== 'undefined' && process?.env) return process.env[k] ?? ''
+  return ''
+}
 
 // ── Proveedores ──────────────────────────────────────────────────────────────
 async function callClaude(model: string, system: string, messages: Msg[], images: Image[], maxTokens: number) {

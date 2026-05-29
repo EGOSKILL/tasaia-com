@@ -12,5 +12,9 @@
     "check": "python3 scripts/pre-deploy-check.py dist/app.js"
   },
   "engines": { "node": ">=18" },
-  "devDependencies": { "esbuild": "^0.21.5" }
+  "devDependencies": {
+    "esbuild": "^0.21.5",
+    "@vercel/node": "^3.2.0",
+    "@types/node": "^20.14.0"
+  }
 }

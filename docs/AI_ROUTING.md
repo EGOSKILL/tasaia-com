@@ -65,3 +65,20 @@ Si en algún momento mueves lógica de IA a funciones de Vercel, ahí irían en 
 Vercel. La regla: la clave vive donde se ejecuta el código que llama a la API, nunca en el cliente.
 
 > Implementación lista para usar en `supabase/functions/_shared/ai-router.ts`.
+
+## Implementación en Vercel (elegida): `/api/ai`
+
+La IA corre en **Vercel** usando las API keys de las **env vars de Vercel**. Archivo:
+`api/ai.ts` — función serverless que:
+- Exige **sesión de Supabase válida** (Bearer token) → no es un proxy abierto.
+- Llama al router compartido (`callAI`) → elige Claude/Gemini/Perplexity por tarea.
+- Devuelve `{ text, citations, model, provider }`.
+
+### Variables a configurar en Vercel
+`ANTHROPIC_API_KEY`, `GEMINI_API_KEY`, `PERPLEXITY_API_KEY` (ya puestas) y además
+`SUPABASE_URL`, `SUPABASE_ANON_KEY` (para validar el login). El frontend llama a
+`/api/ai` (mismo origen) con el access token de Supabase; las claves nunca salen del servidor.
+
+### Migración del frontend
+Reapuntar las llamadas de IA actuales (que van a `supabase.co/functions/v1/...`) a `/api/ai`
+con el `task` correspondiente. Se puede hacer feature por feature (empezando por el chat).
