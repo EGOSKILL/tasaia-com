@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#060709">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-180.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-32.png">
+<title>Política de privacidad — TasaIA</title>
+<meta name="description" content="Política de privacidad de TasaIA. Cómo recogemos, usamos y protegemos tus datos personales. RGPD compliant.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://tasaia.com/privacidad">
+<meta property="og:title" content="Política de privacidad — TasaIA">
+<meta property="og:description" content="Política de privacidad de TasaIA. Cómo recogemos, usamos y protegemos tus datos personales. RGPD compliant.">
+<meta property="og:url" content="https://tasaia.com/privacidad">
+<meta property="og:site_name" content="TasaIA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --void:#060709;--deep:#0c0e14;--surface:#13151e;--raised:#191c27;--line:#21253a;--line2:#2a2f46;
+  --gold:#c8923a;--gold2:#e8b252;--gold3:#f5d080;--cream:#f0e8d4;
+  --sage:#2eb87a;--coral:#e05642;--sky:#3d8ef0;--amber:#e09020;
+  --text:#f2f4ff;--text2:#b8c0d8;--text3:#6a7090;--r:12px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{height:auto;min-height:100%;}
+body{font-family:'DM Sans',sans-serif;background:var(--void);color:var(--text);line-height:1.65;min-height:100vh;}
+
+/* Nav */
+.lg-nav{
+  position:sticky;top:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 40px;
+  background:rgba(6,7,9,.94);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(200,146,58,.1);
+}
+@media(max-width:600px){.lg-nav{padding:12px 16px;}}
+.lg-nav-logo{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--gold);text-decoration:none;letter-spacing:-.5px;}
+.lg-nav-back{font-size:13px;color:var(--text3);text-decoration:none;display:flex;align-items:center;gap:6px;transition:color .15s;}
+.lg-nav-back:hover{color:var(--gold);}
+
+/* Content */
+.lg-wrap{max-width:760px;margin:0 auto;padding:56px 40px 80px;}
+@media(max-width:600px){.lg-wrap{padding:36px 20px 60px;}}
+
+.lg-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(200,146,58,.1);border:1px solid rgba(200,146,58,.2);
+  border-radius:20px;padding:4px 14px;font-size:11px;color:var(--gold);
+  letter-spacing:.5px;text-transform:uppercase;font-weight:500;margin-bottom:20px;
+}
+.lg-title{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:600;color:var(--cream);line-height:1.1;margin-bottom:10px;}
+.lg-updated{font-size:12px;color:var(--text3);margin-bottom:40px;}
+.lg-divider{height:1px;background:var(--line);margin:32px 0;}
+
+/* Sections */
+.lg-section{margin-bottom:36px;}
+.lg-section h2{font-size:18px;font-weight:700;color:var(--cream);margin-bottom:14px;padding-left:14px;border-left:3px solid var(--gold);}
+.lg-section h3{font-size:15px;font-weight:600;color:var(--text2);margin:18px 0 8px;}
+.lg-section p{font-size:14px;color:var(--text2);line-height:1.7;margin-bottom:12px;}
+.lg-section ul{padding-left:20px;margin-bottom:12px;}
+.lg-section li{font-size:14px;color:var(--text2);line-height:1.7;margin-bottom:5px;}
+.lg-section a{color:var(--sky);text-decoration:none;}
+.lg-section a:hover{text-decoration:underline;}
+
+/* Info box */
+.lg-infobox{background:rgba(61,142,240,.06);border:1px solid rgba(61,142,240,.2);border-radius:10px;padding:14px 18px;margin:16px 0;}
+.lg-infobox p{color:var(--text2);font-size:13px;margin:0;}
+
+/* Warning box */
+.lg-warnbox{background:rgba(200,146,58,.06);border:1px solid rgba(200,146,58,.2);border-radius:10px;padding:14px 18px;margin:16px 0;}
+.lg-warnbox p{color:var(--text2);font-size:13px;margin:0;}
+
+/* Contact card */
+.lg-contact{background:var(--raised);border:1px solid var(--line2);border-radius:12px;padding:20px 24px;margin-top:32px;}
+.lg-contact h3{font-size:15px;font-weight:600;color:var(--cream);margin-bottom:10px;}
+.lg-contact p{font-size:13px;color:var(--text2);margin-bottom:5px;}
+
+/* Footer */
+.lg-footer{border-top:1px solid var(--line);padding:24px 40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+@media(max-width:600px){.lg-footer{padding:20px 16px;flex-direction:column;align-items:flex-start;gap:10px;}}
+.lg-footer-copy{font-size:11px;color:var(--text3);}
+.lg-footer-links{display:flex;gap:16px;}
+.lg-footer-links a{font-size:12px;color:var(--text3);text-decoration:none;}
+.lg-footer-links a:hover{color:var(--text2);}
+
+/* Cookie table */
+.lg-table{width:100%;border-collapse:collapse;font-size:13px;margin:16px 0;}
+.lg-table th{text-align:left;padding:9px 12px;font-size:11px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.5px;border-bottom:1px solid var(--line2);}
+.lg-table td{padding:9px 12px;color:var(--text2);border-bottom:1px solid rgba(255,255,255,.04);}
+.lg-table tr:last-child td{border-bottom:none;}
+.lg-table td:first-child{color:var(--cream);font-family:'DM Mono',monospace;font-size:12px;}
+
+/* Toggle for cookies */
+.cookie-toggle{display:flex;align-items:center;justify-content:space-between;background:var(--raised);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:8px;}
+.cookie-toggle-info h4{font-size:14px;font-weight:600;color:var(--cream);margin-bottom:3px;}
+.cookie-toggle-info p{font-size:12px;color:var(--text3);}
+.cookie-toggle-switch{flex-shrink:0;margin-left:16px;}
+.cookie-badge-required{font-size:10px;background:rgba(46,184,122,.15);color:var(--sage);padding:2px 8px;border-radius:10px;font-weight:500;}
+
+
+/* ════════════ PWA Mobile — Legal pages ════════════ */
+* { -webkit-tap-highlight-color: transparent; box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-overflow-scrolling: touch; height: auto; }
+body { -webkit-text-size-adjust: 100%; min-height: 100vh; min-height: -webkit-fill-available; }
+a, button { touch-action: manipulation; }
+input { font-size: 16px !important; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 4px; }
+img { max-width: 100%; height: auto; }
+@media (max-width: 480px) {
+  .lg-wrap { padding: 28px 16px 60px !important; }
+  .lg-title { font-size: 30px !important; }
+  .lg-nav { padding: 12px 16px !important; }
+  .lg-section h2 { font-size: 16px !important; }
+  .lg-section p, .lg-section li { font-size: 13px !important; }
+  .lg-table { font-size: 12px !important; }
+  .lg-table th, .lg-table td { padding: 7px 8px !important; }
+  .lg-footer { padding: 16px !important; flex-direction: column; gap: 10px; }
+  .lg-footer-links { flex-wrap: wrap; gap: 12px; }
+}
+@media (max-width: 390px) {
+  .lg-title { font-size: 26px !important; }
+  .lg-wrap { padding: 20px 12px 60px !important; }
+}
+
+</style>
+</head>
+<body>
+
+<nav class="lg-nav">
+  <a href="/" class="lg-nav-logo">TasaIA</a>
+  <a href="/" class="lg-nav-back">← Volver a TasaIA</a>
+</nav>
+
+
+<div class="lg-wrap">
+  <div class="lg-badge">Privacidad y datos</div>
+  <h1 class="lg-title">Política de privacidad</h1>
+  <p class="lg-updated">Última actualización: marzo de 2025 · RGPD / LOPD-GDD compliant</p>
+  <hr class="lg-divider">
+
+  <div class="lg-infobox">
+    <p>TasaIA cumple con el Reglamento General de Protección de Datos (RGPD/GDPR) y la Ley Orgánica 3/2018 (LOPD-GDD). Esta política explica qué datos recogemos, cómo los usamos y cuáles son tus derechos.</p>
+  </div>
+
+  <div class="lg-section">
+    <h2>1. Responsable del tratamiento</h2>
+    <p><strong>TasaIA S.L.</strong><br>
+    Domicilio social: Barcelona, España<br>
+    Email de contacto: <a href="mailto:privacidad@tasaia.com">privacidad@tasaia.com</a><br>
+    DPO (Delegado de Protección de Datos): <a href="mailto:dpo@tasaia.com">dpo@tasaia.com</a></p>
+  </div>
+
+  <div class="lg-section">
+    <h2>2. Datos que recogemos</h2>
+    <h3>2.1 Datos de registro</h3>
+    <ul>
+      <li>Nombre completo y dirección de email</li>
+      <li>Contraseña (almacenada con hash bcrypt, nunca en texto plano)</li>
+      <li>Perfil de usuario (propietario, comprador, profesional)</li>
+      <li>Datos de empresa y número de licencia (solo profesionales)</li>
+    </ul>
+    <h3>2.2 Datos de uso</h3>
+    <ul>
+      <li>Valoraciones e informes generados</li>
+      <li>URLs de anuncios analizados</li>
+      <li>Datos de inmuebles introducidos por el usuario</li>
+      <li>Historial de análisis y documentos procesados</li>
+    </ul>
+    <h3>2.3 Datos de perfil financiero (opcionales)</h3>
+    <ul>
+      <li>Ingresos netos mensuales y gastos fijos (para el detector de asequibilidad)</li>
+      <li>Ahorros disponibles e hipoteca estimada</li>
+      <li>Estos datos se usan exclusivamente para calcular la capacidad de compra dentro de la plataforma y nunca se comparten con terceros</li>
+    </ul>
+    <h3>2.4 Datos técnicos</h3>
+    <ul>
+      <li>Dirección IP, tipo de navegador y sistema operativo</li>
+      <li>Datos de sesión y cookies técnicas</li>
+      <li>Logs de actividad para diagnóstico y seguridad</li>
+    </ul>
+    <h3>2.5 Datos de contacto para tasación homologada</h3>
+    <ul>
+      <li>Nombre, teléfono y email cuando se solicita contacto con tasador</li>
+      <li>Dirección del inmueble y propósito de la tasación</li>
+      <li>Consentimiento explícito registrado con fecha, hora e IP</li>
+    </ul>
+  </div>
+
+  <div class="lg-section">
+    <h2>3. Finalidad y base legal del tratamiento</h2>
+    <table class="lg-table">
+      <tr><th>Finalidad</th><th>Base legal</th></tr>
+      <tr><td>Prestación del servicio de valoración</td><td>Ejecución de contrato (art. 6.1.b RGPD)</td></tr>
+      <tr><td>Facturación y pagos</td><td>Obligación legal (art. 6.1.c RGPD)</td></tr>
+      <tr><td>Perfil financiero de asequibilidad</td><td>Consentimiento explícito (art. 6.1.a RGPD)</td></tr>
+      <tr><td>Comunicaciones de servicio</td><td>Interés legítimo (art. 6.1.f RGPD)</td></tr>
+      <tr><td>Mejora del servicio y modelos IA</td><td>Interés legítimo (datos anonimizados)</td></tr>
+      <tr><td>Marketplace y leads</td><td>Consentimiento explícito (art. 6.1.a RGPD)</td></tr>
+      <tr><td>Seguridad y prevención de fraude</td><td>Interés legítimo (art. 6.1.f RGPD)</td></tr>
+    </table>
+  </div>
+
+  <div class="lg-section">
+    <h2>4. Conservación de los datos</h2>
+    <ul>
+      <li><strong>Datos de cuenta activa:</strong> mientras el usuario mantenga la cuenta</li>
+      <li><strong>Después de la baja:</strong> 12 meses para obligaciones legales, luego eliminación</li>
+      <li><strong>Datos de facturación:</strong> 7 años según obligaciones fiscales (Ley 58/2003)</li>
+      <li><strong>Perfil financiero:</strong> se elimina al solicitar la baja o en cualquier momento</li>
+      <li><strong>Logs técnicos:</strong> 90 días</li>
+    </ul>
+  </div>
+
+  <div class="lg-section">
+    <h2>5. Compartición de datos</h2>
+    <p>TasaIA <strong>nunca vende datos personales a terceros</strong>. Los datos pueden compartirse exclusivamente con:</p>
+    <ul>
+      <li><strong>Supabase:</strong> base de datos y autenticación (servidores en la UE — AWS eu-west-1)</li>
+      <li><strong>Stripe:</strong> procesamiento de pagos (certificado PCI DSS Nivel 1)</li>
+      <li><strong>Anthropic:</strong> procesamiento de IA (solo el texto del anuncio o descripción del inmueble, sin datos personales identificativos)</li>
+      <li><strong>Tasadores homologados:</strong> exclusivamente cuando el usuario acepta expresamente el contacto, con los datos mínimos necesarios</li>
+      <li><strong>Autoridades:</strong> cuando sea requerido por ley</li>
+    </ul>
+  </div>
+
+  <div class="lg-section">
+    <h2>6. Transferencias internacionales</h2>
+    <p>Anthropic tiene sede en EE.UU. El tratamiento de datos para la generación de análisis con IA se realiza bajo Cláusulas Contractuales Estándar (SCCs) aprobadas por la Comisión Europea. Los datos de identificación personal no se incluyen en las peticiones a la API de IA.</p>
+  </div>
+
+  <div class="lg-section">
+    <h2>7. Tus derechos</h2>
+    <p>De acuerdo con el RGPD, tienes derecho a:</p>
+    <ul>
+      <li><strong>Acceso:</strong> obtener confirmación de si tratamos tus datos y una copia de los mismos</li>
+      <li><strong>Rectificación:</strong> corregir datos inexactos o incompletos</li>
+      <li><strong>Supresión:</strong> solicitar la eliminación de tus datos ("derecho al olvido")</li>
+      <li><strong>Oposición:</strong> oponerte al tratamiento basado en interés legítimo</li>
+      <li><strong>Limitación:</strong> solicitar la suspensión del tratamiento en ciertos casos</li>
+      <li><strong>Portabilidad:</strong> recibir tus datos en formato estructurado y legible</li>
+      <li><strong>Retirar el consentimiento</strong> en cualquier momento, sin que ello afecte a la licitud del tratamiento previo</li>
+    </ul>
+    <p>Para ejercer cualquier derecho, escribe a <a href="mailto:privacidad@tasaia.com">privacidad@tasaia.com</a>. Responderemos en un plazo máximo de 30 días.</p>
+    <p>También puedes presentar una reclamación ante la <strong>Agencia Española de Protección de Datos</strong> (AEPD): <a href="https://www.aepd.es" target="_blank">www.aepd.es</a></p>
+  </div>
+
+  <div class="lg-section">
+    <h2>8. Seguridad</h2>
+    <p>TasaIA aplica medidas técnicas y organizativas para proteger tus datos:</p>
+    <ul>
+      <li>Cifrado en tránsito (TLS 1.3) y en reposo</li>
+      <li>Autenticación segura con hash bcrypt para contraseñas</li>
+      <li>Row Level Security (RLS) en base de datos — cada usuario solo accede a sus propios datos</li>
+      <li>Tokens JWT con expiración, sin almacenamiento de contraseñas en texto plano</li>
+      <li>Auditorías periódicas de seguridad</li>
+    </ul>
+  </div>
+
+  <div class="lg-section">
+    <h2>9. Menores de edad</h2>
+    <p>TasaIA no está destinado a menores de 18 años. Si detectamos que un menor ha proporcionado datos sin consentimiento paterno, los eliminaremos inmediatamente.</p>
+  </div>
+
+  <div class="lg-contact">
+    <h3>Contacto — Protección de datos</h3>
+    <p>Email: <a href="mailto:privacidad@tasaia.com">privacidad@tasaia.com</a></p>
+    <p>DPO: <a href="mailto:dpo@tasaia.com">dpo@tasaia.com</a></p>
+    <p>TasaIA S.L. · Barcelona, España</p>
+  </div>
+</div>
+
+
+<footer class="lg-footer">
+  <div class="lg-footer-copy">© 2025 TasaIA — Tasador inmobiliario con IA</div>
+  <div class="lg-footer-links">
+    <a href="/legal" >Términos</a>
+    <a href="/privacidad" style="color:var(--gold)">Privacidad</a>
+    <a href="/cookies" >Cookies</a>
+    <a href="mailto:hola@tasaia.com">Contacto</a>
+  </div>
+</footer>
+
+</body>
+</html>
