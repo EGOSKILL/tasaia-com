@@ -47,3 +47,23 @@ service-role key sin autenticación interna.
 ## Pendiente de auditar (mismo patrón)
 `admin-panel`, `admin-stats`, `admin-impersonate` (versiones antiguas, no llamadas por el
 frontend pero públicas). Revisar/neutralizar.
+
+## Actualización — bloqueo de funciones SECURITY DEFINER (migración aplicada)
+
+Aplicada migración `lockdown_security_definer_revoke_public`: en las 12 funciones
+`SECURITY DEFINER` flagadas se hizo `REVOKE EXECUTE ... FROM PUBLIC, anon` y
+`GRANT EXECUTE ... TO authenticated, service_role`.
+
+Resultado verificado con los security advisors:
+- ✅ Las 12 alertas `anon_security_definer_function_executable` → **eliminadas**.
+- Quedan las `authenticated_*` (12), aceptables y de bajo riesgo: requieren sesión
+  iniciada y son necesarias (is_admin para los checks de admin, triggers, edge functions).
+- `REVOKE ... FROM anon` por sí solo NO bastaba: en Supabase el acceso venía del grant a
+  PUBLIC; el patrón correcto es revocar PUBLIC y conceder a los roles concretos.
+
+### Estado de seguridad tras esta sesión
+- RLS: ✅ activo en las 110 tablas.
+- Funciones públicas peligrosas: ✅ cerradas/neutralizadas (ver tabla arriba).
+- Abuso anónimo vía RPC: ✅ cerrado.
+- Pendiente: rotar API keys, borrar funciones test/legacy (CLI), desplegar `buy-lead`,
+  restringir listado de 3 buckets públicos.
