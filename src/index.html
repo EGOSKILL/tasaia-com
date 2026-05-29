@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover,user-scalable=no,maximum-scale=1,minimum-scale=1">
+
+<!-- ═══ PWA & MOBILE ════════════════════════════════════════════════════════ -->
+<!-- Android / Chrome PWA -->
+
+<meta name="theme-color" content="#060709" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0c0e14" media="(prefers-color-scheme: light)">
+
+<meta name="application-name" content="TasaIA">
+
+<!-- iOS / Safari PWA -->
+
+
+
+
+<meta name="format-detection" content="telephone=no">
+
+<!-- iOS splash screens — iPhone models -->
+<!-- iPhone 16 Pro Max (430×932) -->
+<link rel="apple-touch-startup-image" media="screen and (device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/splash/splash-430x932.png">
+<!-- iPhone 16 Pro / 15 Pro (393×852) -->
+<link rel="apple-touch-startup-image" media="screen and (device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/splash/splash-393x852.png">
+<!-- iPhone 16 / 15 / 14 (390×844) -->
+<link rel="apple-touch-startup-image" media="screen and (device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/splash/splash-390x844.png">
+<!-- iPhone 14 Plus / 13 Pro Max (428×926) -->
+<link rel="apple-touch-startup-image" media="screen and (device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/splash/splash-428x926.png">
+<!-- iPhone SE 3rd gen (375×667) -->
+<link rel="apple-touch-startup-image" media="screen and (device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/splash/splash-375x667.png">
+<!-- iPad Pro 12.9 -->
+<link rel="apple-touch-startup-image" media="screen and (device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/splash/splash-1024x1366.png">
+<!-- iPad Pro 11 / iPad Air -->
+<link rel="apple-touch-startup-image" media="screen and (device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/splash/splash-834x1194.png">
+<!-- iPad 10th gen -->
+<link rel="apple-touch-startup-image" media="screen and (device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/splash/splash-820x1180.png">
+
+<!-- Apple Touch Icons — all sizes -->
+
+<link rel="apple-touch-icon" sizes="152x152" href="/icons/icon-152.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/icons/icon-144.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/icons/icon-120.png">
+<link rel="apple-touch-icon" sizes="76x76"   href="/icons/icon-96.png">
+
+<!-- Favicon cascade -->
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/icons/icon-16.png">
+<link rel="shortcut icon" href="/icons/icon-32.png">
+
+<!-- Windows tiles -->
+<meta name="msapplication-TileColor" content="#060709">
+<meta name="msapplication-TileImage" content="/icons/icon-144.png">
+<meta name="msapplication-config" content="none">
+
+<!-- Samsung Internet -->
+<meta name="msapplication-navbutton-color" content="#c8923a">
+<title>TasaIA — El asesor inmobiliario IA del vendedor | Negociación + Valoración</title>
+<meta name="description" content="TasaIA es el asesor inmobiliario IA del vendedor. Analiza tu contrato de encargo, optimiza tu comisión, negocia con argumentos reales y maximiza tu neto final. Gratis para empezar.">
+
+<meta name="keywords" content="tasador inmobiliario, tasador inmuebles, valoración inmobiliaria, tasación vivienda, valoración piso online, tasación piso, precio vivienda, tasador con inteligencia artificial, valoración inmueble IA, análisis inmobiliario, tasación homologada, herramienta valoración inmuebles">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://tasaia.com/">
+<link rel="alternate" hreflang="es" href="https://tasaia.com/">
+<link rel="alternate" hreflang="en" href="https://tasaia.com/en/">
+<link rel="alternate" hreflang="fr" href="https://tasaia.com/fr/">
+<link rel="alternate" hreflang="it" href="https://tasaia.com/it/">
+<link rel="alternate" hreflang="de" href="https://tasaia.com/de/">
+<link rel="alternate" hreflang="x-default" href="https://tasaia.com/">
+<!-- PWA -->
+<link rel="manifest" href="/manifest.json">
+<link rel="preload" href="/app.js?v=70" as="script">
+
+
+
+<!-- iOS / Safari -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TasaIA">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-180.png">
+<meta name="apple-touch-fullscreen" content="yes">
+
+<!-- Android / Chrome -->
+<meta name="mobile-web-app-capable" content="yes">
+
+<!-- Open Graph -->
+<meta property="og:title" content="TasaIA — El asesor inmobiliario IA del vendedor">
+<meta property="og:description" content="El tasador inmobiliario con inteligencia artificial. Valora cualquier inmueble en segundos, detecta si un anuncio está caro o barato, y conecta con tasadores homologados. Gratis para empezar.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tasaia.com">
+<meta property="og:image" content="https://tasaia.com/icons/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TasaIA — El asesor inmobiliario IA del vendedor">
+
+<!-- Preconnect -->
+<link rel="preconnect" href="https://hlwhwfctrilqbysgrqke.supabase.co">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=70">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"TasaIA","applicationCategory":"FinanceApplication","operatingSystem":"Web","url":"https://tasaia.com","description":"Plataforma de tasación inmobiliaria con inteligencia artificial. Valoración de inmuebles en tiempo real, análisis de anuncios, detección de riesgos y tasaciones homologadas.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué es TasaIA?","acceptedAnswer":{"@type":"Answer","text":"TasaIA es un tasador inmobiliario con IA que permite valorar cualquier inmueble en segundos, analizar anuncios y conectar con tasadores homologados."}},{"@type":"Question","name":"¿Cómo funciona la valoración con IA?","acceptedAnswer":{"@type":"Answer","text":"TasaIA analiza comparables de mercado y aplica modelos multicapa ajustando por orientación, planta, reforma y zona micro-local. Resultado en 60 segundos."}},{"@type":"Question","name":"¿TasaIA ofrece tasaciones homologadas?","acceptedAnswer":{"@type":"Answer","text":"Sí. TasaIA conecta con tasadores homologados colegiados para tasaciones con validez legal. Precio entre 150€ y 400€."}}]}]}
+</script>
+<!-- Google Analytics GA4 — activar con ID de medición -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script src="/boot/00-pre.js?v=70"></script>
+</head>
+
+<body>
+
+<div id="auth-screen">
+
+<!-- ██ NAV ██████████████████████████████████████████████████████████████████ -->
+<nav class="ld-nav" role="navigation" aria-label="Navegación principal">
+  <div style="display:flex;align-items:center;gap:16px">
+    <div>
+      <div class="ld-nav-logo">TasaIA</div>
+    </div>
+    <!-- Nav links desktop -->
+    <div style="display:flex;gap:4px;margin-left:20px" class="ld-nav-links-desktop" id="ld-nav-links">
+      <a href="#propietarios" onclick="smoothScroll('propietarios');return false" style="font-size:13px;color:var(--text3);text-decoration:none;padding:6px 12px;border-radius:6px;transition:color .15s" onmouseover="this.style.color='var(--text)'" onmouseout="this.style.color='var(--text3)'">Para propietarios</a>
+      <a href="#compradores" onclick="smoothScroll('compradores');return false" style="font-size:13px;color:var(--text3);text-decoration:none;padding:6px 12px;border-radius:6px" onmouseover="this.style.color='var(--text)'" onmouseout="this.style.color='var(--text3)'">Para compradores</a>
+      <a href="#profesionales" onclick="smoothScroll('profesionales');return false" style="font-size:13px;color:var(--text3);text-decoration:none;padding:6px 12px;border-radius:6px" onmouseover="this.style.color='var(--text)'" onmouseout="this.style.color='var(--text3)'">Profesionales</a>
+      <a href="#como-funciona" onclick="smoothScroll('como-funciona');return false" style="font-size:13px;color:var(--text3);text-decoration:none;padding:6px 12px;border-radius:6px" onmouseover="this.style.color='var(--text)'" onmouseout="this.style.color='var(--text3)'">Cómo funciona</a>
+    </div>
+  </div>
+  <div class="ld-nav-right">
+    <!-- Idioma -->
+    <div class="ld-lang-wrap">
+      <button class="ld-lang-btn" onclick="toggleLdLang()" id="ld-lang-btn" aria-label="Cambiar idioma">
+        <span id="ld-lang-flag">🇪🇸</span>
+        <span id="ld-lang-code">ES</span>
+        <span style="font-size:9px;opacity:.7">▼</span>
+      </button>
+      <div class="ld-lang-menu" id="ld-lang-menu" role="menu">
+        <div class="ld-lang-item" onclick="ldSwitchLang('es')" role="menuitem"><span>🇪🇸</span>Español</div>
+        <div class="ld-lang-item" onclick="ldSwitchLang('en')" role="menuitem"><span>🇬🇧</span>English</div>
+        <div class="ld-lang-item" onclick="ldSwitchLang('fr')" role="menuitem"><span>🇫🇷</span>Français</div>
+        <div class="ld-lang-item" onclick="ldSwitchLang('it')" role="menuitem"><span>🇮🇹</span>Italiano</div>
+        <div class="ld-lang-item" onclick="ldSwitchLang('de')" role="menuitem"><span>🇩🇪</span>Deutsch</div>
+      </div>
+    </div>
+    <!-- Theme -->
+    <button onclick="toggleTheme()" id="theme-btn-auth" aria-label="Cambiar tema" style="padding:6px 8px;border-radius:7px;background:rgba(200,146,58,.08);border:1px solid rgba(200,146,58,.18);color:var(--gold2);font-size:13px;cursor:pointer;line-height:1">☀️</button>
+    <!-- Auth -->
+    <button class="ld-nav-btn ld-nav-login" onclick="ldScrollToForm('login')" id="ld-nav-login-btn">Iniciar sesión</button>
+    <button class="ld-nav-btn ld-nav-register" onclick="ldScrollToForm('register')">Registrarse gratis</button>
+  </div>
+</nav>
+
+<!-- ██ HERO ███████████████████████████████████████████████████████████████████ -->
+<section class="ld-hero" id="hero" aria-label="Sección principal">
+  <!-- COPY -->
+  <div class="ld-hero-copy">
+    <div class="ld-hero-eyebrow">
+      <div class="ld-hero-eyebrow-dot"></div>
+      <span id="ld-hero-eyebrow-text">El asesor inmobiliario IA del vendedor · En tiempo real</span>
+    </div>
+
+    <h1 class="ld-hero-title" id="ld-hero-title">
+      La inteligencia<br>
+      entre tú y<br>
+      <em>la agencia inmobiliaria</em>
+    </h1>
+
+    <p class="ld-hero-sub" id="ld-hero-sub">
+      TasaIA analiza tu nota de encargo, detecta cláusulas problemáticas, calcula cuánto estás dejando sobre la mesa y genera la contraoferta lista para enviar. No eres una tasadora. No es una agencia. Es tu ventaja en la negociación.
+    </p>
+
+    <div class="ld-hero-features">
+      <div class="ld-feat-chip"><span>✓</span> Analiza tu nota de encargo en segundos</div>
+      <div class="ld-feat-chip"><span>✓</span> Detecta comisiones abusivas y cláusulas problemáticas</div>
+      <div class="ld-feat-chip"><span>✓</span> Calcula cuánto pierdes con la estructura actual</div>
+      <div class="ld-feat-chip"><span>✓</span> Genera la contraoferta lista para enviar</div>
+      <div class="ld-feat-chip"><span>✓</span> Score 0–100 de cualquier propuesta de agencia</div>
+      <div class="ld-feat-chip"><span>✓</span> Valoración de tu inmueble gratis al registrarte</div>
+      <div class="ld-feat-chip"><span>✓</span> Mr. House: tu asesor IA disponible 24/7</div>
+    </div>
+
+    <div class="ld-hero-stats">
+      <div class="ld-stat">
+        <div class="ld-stat-num">2–5%</div>
+        <div class="ld-stat-lbl">comisión en juego en tu venta</div>
+      </div>
+      <div class="ld-stat">
+        <div class="ld-stat-num">60s</div>
+        <div class="ld-stat-lbl">para analizar tu contrato</div>
+      </div>
+      <div class="ld-stat">
+        <div class="ld-stat-num">Score</div>
+        <div class="ld-stat-lbl">objetivo 0–100 de tu encargo</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FORM -->
+  <div id="ld-form-anchor">
+    <div class="ld-form-panel" role="complementary" aria-label="Formulario de acceso">
+      <div class="ld-form-header">
+        <div class="ld-form-title" id="ld-form-title">Empieza gratis ahora</div>
+        <div class="ld-form-sub" id="ld-form-sub">Sin tarjeta de crédito · Cancela cuando quieras</div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="ld-tabs">
+        <div class="ld-tab active" id="tab-login" onclick="switchLdTab('login')">Iniciar sesión</div>
+        <div class="ld-tab" id="tab-reg" onclick="switchLdTab('register')">Crear cuenta</div>
+      </div>
+
+      <!-- Login form -->
+      <div id="form-login"><form id="form-login-inner" onsubmit="doLogin();return false" autocomplete="on" novalidate>
+        <div class="field" style="margin-bottom:12px">
+          <label for="login-email" style="font-size:12px;color:var(--text3);display:block;margin-bottom:5px">Email</label>
+          <input type="email" id="login-email" name="email" placeholder="tu-correo" autocomplete="email"
+            style="width:100%;background:var(--raised);border:1px solid var(--line2);color:var(--text);padding:11px 14px;border-radius:9px;font-size:13.5px;outline:none;font-family:'DM Sans',sans-serif;box-sizing:border-box"
+            onfocus="this.style.borderColor='var(--gold)'" onblur="this.style.borderColor='var(--line2)'"
+            onkeydown="if(event.key==='Enter')doLogin()">
+        </div>
+        <div class="field" style="margin-bottom:16px;position:relative">
+          <label for="login-pass" style="font-size:12px;color:var(--text3);display:block;margin-bottom:5px">Contraseña</label>
+          <input type="password" id="login-pass" name="password" placeholder="••••••••" autocomplete="current-password"
+            style="width:100%;background:var(--raised);border:1px solid var(--line2);color:var(--text);padding:11px 14px;border-radius:9px;font-size:13.5px;outline:none;font-family:'DM Sans',sans-serif;box-sizing:border-box"
+            onfocus="this.style.borderColor='var(--gold)'" onblur="this.style.borderColor='var(--line2)'"
+            onkeydown="if(event.key==='Enter')doLogin()">
+        </div>
+        <button id="login-btn" type="submit" style="width:100%;padding:12px;background:linear-gradient(135deg,var(--gold),var(--gold2));border:none;border-radius:9px;font-size:14px;font-weight:700;color:#000;cursor:pointer;font-family:'DM Sans',sans-serif">
+          Entrar
+        </button>
+        <div style="text-align:center;margin-top:12px;font-size:12px;color:var(--text3)">
+          <a onclick="sendPasswordReset()" style="color:var(--sky);cursor:pointer;text-decoration:none">¿Olvidaste tu contraseña?</a>
+        </div>
+      </form></div>
+
+      <!-- Register form -->
+      <div id="form-register" style="display:none"><form id="form-register-inner" onsubmit="doRegister();return false" autocomplete="on" novalidate>
+        <div class="field" style="margin-bottom:10px">
+          <label for="reg-name" style="font-size:12px;color:var(--text3);display:block;margin-bottom:5px">Nombre completo</label>
+          <input type="text" id="reg-name" name="name" placeholder="Tu nombre" autocomplete="name"
+            style="width:100%;background:var(--raised);border:1px solid var(--line2);color:var(--text);padding:10px 14px;border-radius:9px;font-size:13.5px;outline:none;font-family:'DM Sans',sans-serif;box-sizing:border-box"
+            onfocus="this.style.borderColor='var(--gold)'" onblur="this.style.borderColor='var(--line2)'">
+        </div>
+        <div class="field" style="margin-bottom:10px">
+          <label for="reg-email" style="font-size:12px;color:var(--text3);display:block;margin-bottom:5px">Email</label>
+          <input type="email" id="reg-email" name="email" placeholder="tu-correo" autocomplete="email"
+            style="width:100%;background:var(--raised);border:1px solid var(--line2);color:var(--text);padding:10px 14px;border-radius:9px;font-size:13.5px;outline:none;font-family:'DM Sans',sans-serif;box-sizing:border-box"
+            onfocus="this.style.borderColor='var(--gold)'" onblur="this.style.borderColor='var(--line2)'">
+        </div>
+        <div class="field" style="margin-bottom:10px">
+          <label for="reg-pass" style="font-size:12px;color:var(--text3);display:block;margin-bottom:5px">Contraseña</label>
+          <input type="password" id="reg-pass" name="new-password" placeholder="Mínimo 6 caracteres" autocomplete="new-password"
+            style="width:100%;background:var(--raised);border:1px solid var(--line2);color:var(--text);padding:10px 14px;border-radius:9px;font-size:13.5px;outline:none;font-family:'DM Sans',sans-serif;box-sizing:border-box"
+            onfocus="this.style.borderColor='var(--gold)'" onblur="this.style.borderColor='var(--line2)'">
+        </div>
+        <div class="field" style="margin-bottom:14px">
+          <label style="font-size:12px;color:var(--text3);display:block;margin-bottom:5px">Perfil principal</label>
+          <select id="reg-type" name="user-type" autocomplete="off" style="width:100%;background:var(--raised);border:1px solid var(--line2);color:var(--text);padding:10px 14px;border-radius:9px;font-size:13px;font-family:'DM Sans',sans-serif;box-sizing:border-box">
+            <option value="propietario">Propietario — quiero valorar mi inmueble</option>
+            <option value="comprador">Comprador — quiero analizar anuncios</option>
+            <option value="profesional">Profesional — agente o agencia</option>
+          </select>
+        </div>
+        <div id="ref-code-banner" style="display:none;background:rgba(46,184,122,.1);border:1px solid rgba(46,184,122,.25);border-radius:8px;padding:10px 14px;margin-bottom:10px;font-size:12px;color:#2eb87a;align-items:center;gap:8px">
+          <span>🎁</span> Código de referido: <strong class="ref-code" style="font-family:monospace"></strong>
+        </div>
+        <button id="reg-btn" type="submit" style="width:100%;padding:12px;background:linear-gradient(135deg,var(--gold),var(--gold2));border:none;border-radius:9px;font-size:14px;font-weight:700;color:#000;cursor:pointer;font-family:'DM Sans',sans-serif;margin-bottom:10px">
+          Crear cuenta gratis
+        </button>
+        <div style="font-size:10.5px;color:var(--text3);text-align:center;line-height:1.4">
+          Al registrarte aceptas los <a href="/legal" style="color:var(--sky);text-decoration:none">Términos de uso</a> y la <a href="/privacidad" style="color:var(--sky);text-decoration:none">Política de privacidad</a>
+        </div>
+      </form></div>
+
+      <div id="auth-msg" style="display:none;margin-top:12px;padding:10px 12px;border-radius:8px;font-size:12.5px;text-align:center"></div>
+
+      <!-- Social proof inside form -->
+      <div style="border-top:1px solid var(--line);margin-top:18px;padding-top:14px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:11.5px;color:var(--text3)">
+        <div style="display:flex;gap:-4px">
+          <div style="width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#c8923a,#e8b252);display:flex;align-items:center;justify-content:center;font-size:9px;color:#000;font-weight:700;border:1.5px solid var(--surface)">M</div>
+          <div style="width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#3d8ef0,#7fb8ff);display:flex;align-items:center;justify-content:center;font-size:9px;color:#000;font-weight:700;border:1.5px solid var(--surface);margin-left:-6px">A</div>
+          <div style="width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#2eb87a,#5dd4a3);display:flex;align-items:center;justify-content:center;font-size:9px;color:#000;font-weight:700;border:1.5px solid var(--surface);margin-left:-6px">R</div>
+        </div>
+        <span>+412 usuarios activos</span>
+        <span style="color:var(--gold)">★★★★★</span>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:10px;font-size:11.5px;color:var(--text3)">
+      Sin tarjeta de crédito · Gratis para empezar
+    </div>
+  </div>
+</section>
+
+<!-- ██ TRUST BAR ██████████████████████████████████████████████████████████████ -->
+<div class="ld-trust-bar" role="complementary" aria-label="Indicadores de confianza">
+  <div class="ld-trust-item">✅ <strong>Valoración con IA</strong> en tiempo real</div>
+  <div class="ld-trust-item">🏛️ <strong>Tasaciones homologadas</strong> disponibles</div>
+  <div class="ld-trust-item">🔒 <strong>RGPD compliant</strong> · Datos protegidos</div>
+  <div class="ld-trust-item">⚡ <strong>60 segundos</strong> de tiempo de análisis</div>
+  <div class="ld-trust-item">🌍 <strong>+10 ciudades</strong> europeas cubiertas</div>
+  <div class="ld-trust-item">📁 <strong>Vault de documentos</strong> seguro y privado</div>
+</div>
+
+<!-- ██ TICKER ██████████████████████████████████████████████████████████████████ -->
+<div class="ld-ticker" aria-hidden="true">
+  <div class="ld-ticker-inner">
+    <div class="ld-ticker-item"><div class="dot"></div>Valoración automática de inmuebles</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Análisis de precio de mercado</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Detección de riesgos de comunidad</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Estrategia de negociación</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Análisis estructural de fachadas</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Tasación homologada</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Motor de valoración microlocal</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Score de intención de compra</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Rentabilidad de alquiler</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Valoración automática de inmuebles</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Análisis de precio de mercado</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Detección de riesgos de comunidad</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Estrategia de negociación</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Análisis estructural de fachadas</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Tasación homologada</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Motor de valoración microlocal</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Score de intención de compra</div>
+    <div class="ld-ticker-item"><div class="dot"></div>Rentabilidad de alquiler</div>
+  </div>
+</div>
+
+<!-- ██ PARA QUÉ PERFIL ████████████████████████████████████████████████████████ -->
+<section class="ld-section" id="propietarios" aria-labelledby="propietarios-title">
+  <div class="ld-section-label">Servicios por perfil</div>
+  <h2 class="ld-section-title" id="propietarios-title">Diseñado para cada <em>tipo de usuario</em></h2>
+  <p class="ld-section-sub">TasaIA adapta sus herramientas según si eres propietario, comprador, inversor o profesional del sector inmobiliario.</p>
+
+  <div class="ld-profile-tabs" style="margin-top:28px">
+    <button class="ld-ptab active" onclick="switchLdProfile('owner',this)">🏠 Propietario / Vendedor</button>
+    <button class="ld-ptab" onclick="switchLdProfile('buyer',this)" id="compradores">🔍 Comprador / Inversor</button>
+    <button class="ld-ptab" onclick="switchLdProfile('pro',this)" id="profesionales">🏢 Profesional / Agencia</button>
+    <button class="ld-ptab" onclick="switchLdProfile('appraiser',this)">🏛️ Tasador homologado</button>
+  </div>
+
+  <!-- PROPIETARIO -->
+  <div class="ld-profile-content active" id="ld-profile-owner">
+    <div class="ld-features-grid">
+      <article class="ld-feat-card highlight">
+        <div class="ld-feat-card-icon">📊</div>
+        <h3 class="ld-feat-card-title">Valoración automática de tu inmueble</h3>
+        <p class="ld-feat-card-desc">Motor de valoración multicapa con datos microlocales, comparables de mercado y ajuste por orientación, planta, reforma y calidad constructiva. Resultado en 60 segundos.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">📄</div>
+        <h3 class="ld-feat-card-title">Informe PDF profesional</h3>
+        <p class="ld-feat-card-desc">Documento descargable con el desglose completo de valoración, precio de salida recomendado, análisis de rentabilidad y comparativas de mercado. Ideal para presentar a compradores o a tu agencia.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">💡</div>
+        <h3 class="ld-feat-card-title">Precio de salida recomendado</h3>
+        <p class="ld-feat-card-desc">La IA calcula el precio óptimo de publicación para maximizar la velocidad de venta sin dejar dinero en la mesa. Incluye el margen de negociación esperado según el mercado actual.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">🏛️</div>
+        <h3 class="ld-feat-card-title">Tasación homologada disponible</h3>
+        <p class="ld-feat-card-desc">Si necesitas una tasación con validez legal para hipoteca, herencia, divorcio o declaración fiscal, te conectamos con un tasador colegiado de nuestra red. Precio desde 150€.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">🔍</div>
+        <h3 class="ld-feat-card-title">Análisis de tu competencia</h3>
+        <p class="ld-feat-card-desc">Compara tu inmueble con los comparables activos en portales. Detecta si estás por encima o por debajo de mercado y entiende qué factores diferenciales tiene tu propiedad.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">📈</div>
+        <h3 class="ld-feat-card-title">ROI y análisis de rentabilidad</h3>
+        <p class="ld-feat-card-desc">Si tienes el inmueble en alquiler o quieres calcularlo, la IA analiza la rentabilidad bruta y neta, el rendimiento respecto a la inversión inicial y el potencial de revalorización.</p>
+      </article>
+      <article class="ld-feat-card highlight">
+        <div class="ld-feat-card-icon">📁</div>
+        <h3 class="ld-feat-card-title">Biblioteca de documentos legales</h3>
+        <p class="ld-feat-card-desc">Almacena DNI, escritura, nota simple, certificado energético, IBI y todos los documentos de la firma en un vault privado y seguro. Cuando decidas vender, envía toda la documentación a un notario con un solo clic.</p>
+      </article>
+    </div>
+  </div>
+
+  <!-- COMPRADOR -->
+  <div class="ld-profile-content" id="ld-profile-buyer">
+    <div class="ld-features-grid">
+      <article class="ld-feat-card highlight">
+        <div class="ld-feat-card-icon">🔗</div>
+        <h3 class="ld-feat-card-title">Análisis de anuncios en segundos</h3>
+        <p class="ld-feat-card-desc">Pega la URL de cualquier portal inmobiliario verificado: Habitaclia, Pisos.com, Servihabitat, Lucas Fox y muchos más. TasaIA extrae el precio, superficie y características y lo compara con el mercado real de la zona.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">⚖️</div>
+        <h3 class="ld-feat-card-title">Detector de sobreprecios</h3>
+        <p class="ld-feat-card-desc">La IA calcula si el piso está caro, a precio de mercado o es una oportunidad. Incluye el porcentaje de desviación respecto a comparables de la misma zona y tipología.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">🤝</div>
+        <h3 class="ld-feat-card-title">Estrategia de negociación</h3>
+        <p class="ld-feat-card-desc">TasaIA genera argumentos concretos para negociar: defectos detectados por IA en las fotos, datos de mercado, tiempo en venta y margen estimado de bajada de precio.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">⚠️</div>
+        <h3 class="ld-feat-card-title">Análisis de riesgos ocultos</h3>
+        <p class="ld-feat-card-desc">Detección automática de riesgos de instalaciones (eléctrica, fontanería, climatización), estado de la fachada, riesgo de derramas de comunidad y problemas estructurales visibles.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">🏦</div>
+        <h3 class="ld-feat-card-title">¿Comprar o seguir de alquiler?</h3>
+        <p class="ld-feat-card-desc">Análisis financiero completo que compara el coste total de compra vs alquiler. Calcula el punto de equilibrio, el escenario a 5 y 10 años y la recomendación según tu perfil.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">🔔</div>
+        <h3 class="ld-feat-card-title">Alertas de oportunidades</h3>
+        <p class="ld-feat-card-desc">Configura alertas por zona y presupuesto. Recibes notificación cuando detectamos anuncios con precio significativamente inferior al mercado en tu zona de interés.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">📁</div>
+        <h3 class="ld-feat-card-title">Vault de documentos para la compra</h3>
+        <p class="ld-feat-card-desc">Centraliza toda la documentación necesaria para la firma: DNI, poder notarial, FIPER, arras y más. Cuando tengas el inmueble listo, envía todo al notario directamente desde TasaIA.</p>
+      </article>
+    </div>
+  </div>
+
+  <!-- PROFESIONAL -->
+  <div class="ld-profile-content" id="ld-profile-pro">
+    <div class="ld-features-grid">
+      <article class="ld-feat-card highlight">
+        <div class="ld-feat-card-icon">🏢</div>
+        <h3 class="ld-feat-card-title">Herramientas de agencia avanzadas</h3>
+        <p class="ld-feat-card-desc">Genera informes con tu marca (white-label), accede a análisis de inversión, exporta leads cualificados y gestiona valoraciones de múltiples clientes desde un solo panel.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">🎯</div>
+        <h3 class="ld-feat-card-title">Lead marketplace con Intent Score</h3>
+        <p class="ld-feat-card-desc">Accede a leads de propietarios con intención real de vender, clasificados por nivel de intención (comportamiento, foco, interacción, decisión). Solo pagas por leads cualificados.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">📋</div>
+        <h3 class="ld-feat-card-title">Extracción automática de documentos</h3>
+        <p class="ld-feat-card-desc">Sube nota simple, escritura, IBI, cédula o certificado energético. La IA extrae todos los datos del inmueble en segundos. Elimina la entrada manual de datos en cada captación.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">💼</div>
+        <h3 class="ld-feat-card-title">Informes de inversión para clientes</h3>
+        <p class="ld-feat-card-desc">Genera informes completos de due diligence inmobiliaria: valoración, análisis de rentabilidad, escenarios de revalorización, riesgos legales y recomendación de inversión.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">🔌</div>
+        <h3 class="ld-feat-card-title">API e integración con CRM</h3>
+        <p class="ld-feat-card-desc">Integra TasaIA directamente en tu CRM o portal propio mediante API. Automatiza la valoración en el momento de la captación y enriquece tu base de datos de inmuebles.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">📊</div>
+        <h3 class="ld-feat-card-title">Panel de análisis de mercado</h3>
+        <p class="ld-feat-card-desc">Visualiza tendencias de precio por zona, evolución del stock, absorción de mercado y demanda por tipología. Datos actualizados para argumentar con precisión frente a propietarios y compradores.</p>
+      </article>
+    </div>
+  </div>
+
+  <!-- TASADOR HOMOLOGADO -->
+  <div class="ld-profile-content" id="ld-profile-appraiser">
+    <div class="ld-features-grid">
+      <article class="ld-feat-card highlight">
+        <div class="ld-feat-card-icon">📥</div>
+        <h3 class="ld-feat-card-title">Recibe leads de tasación homologada</h3>
+        <p class="ld-feat-card-desc">TasaIA identifica usuarios con intención real de contratar una tasación homologada y los deriva al tasador colegiado más adecuado según zona de cobertura, tarifa y disponibilidad.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">📑</div>
+        <h3 class="ld-feat-card-title">Informe previo como soporte</h3>
+        <p class="ld-feat-card-desc">Cada lead incluye el informe previo generado por TasaIA: datos del inmueble, valoración estimada, análisis de riesgos y documentación disponible. Optimiza tu tiempo de tasación.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">🗺️</div>
+        <h3 class="ld-feat-card-title">Asignación por zona de cobertura</h3>
+        <p class="ld-feat-card-desc">El sistema de matching asigna leads según tu zona geográfica declarada, tipo de inmueble, disponibilidad actual y tarifa. Configuración desde tu panel profesional.</p>
+      </article>
+      <article class="ld-feat-card">
+        <div class="ld-feat-card-icon">💸</div>
+        <h3 class="ld-feat-card-title">Modelo de fee transparente</h3>
+        <p class="ld-feat-card-desc">Cuando una tasación homologada se realiza apoyándose en el informe previo de TasaIA, se aplica un fee del 15% sobre el importe de la tasación. Solo pagas cuando cierras operaciones.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<hr class="ld-divider">
+
+<!-- ██ CÓMO FUNCIONA ████████████████████████████████████████████████████████ -->
+<section class="ld-section" id="como-funciona" aria-labelledby="como-funciona-title">
+  <div style="max-width:600px">
+    <div class="ld-section-label">Proceso</div>
+    <h2 class="ld-section-title" id="como-funciona-title">Cómo funciona <em>TasaIA</em></h2>
+    <p class="ld-section-sub">Tres pasos para obtener el precio real y el análisis completo de cualquier inmueble.</p>
+  </div>
+
+  <div class="ld-steps">
+    <div class="ld-step ld-fade-in">
+      <div class="ld-step-num">01</div>
+      <h3 class="ld-step-title">Introduce o pega los datos del inmueble</h3>
+      <p class="ld-step-desc">Comparte la dirección, superficie y características del piso, o pega directamente la URL de cualquier portal verificado: Habitaclia, Pisos.com, Servihabitat, BienIci, Immobiliare.it y más.</p>
+    </div>
+    <div class="ld-step ld-fade-in">
+      <div class="ld-step-num">02</div>
+      <h3 class="ld-step-title">La IA analiza el mercado en tiempo real</h3>
+      <p class="ld-step-desc">TasaIA cruza miles de comparables, aplica modelos de valoración multicapa y ajusta el precio según factores micro-locales como la calle exacta, la planta y la orientación.</p>
+    </div>
+    <div class="ld-step ld-fade-in">
+      <div class="ld-step-num">03</div>
+      <h3 class="ld-step-title">Recibe valoración, riesgos y estrategia</h3>
+      <p class="ld-step-desc">Obtén el valor estimado, el rango de confianza, los factores que suben y bajan el precio, los riesgos detectados y la estrategia de negociación. Todo en 60 segundos.</p>
+    </div>
+    <div class="ld-step ld-fade-in">
+      <div class="ld-step-num">04</div>
+      <h3 class="ld-step-title">Descarga el informe o contacta un tasador</h3>
+      <p class="ld-step-desc">Exporta el informe PDF completo o, si necesitas una tasación con validez legal, conéctate con un tasador homologado de nuestra red a la mejor tarifa disponible.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="ld-divider">
+
+<!-- ██ TECNOLOGÍA ██████████████████████████████████████████████████████████ -->
+<section class="ld-section" id="tecnologia" aria-labelledby="tecnologia-title">
+  <div class="ld-tech-grid">
+    <div>
+      <div class="ld-section-label">Tecnología</div>
+      <h2 class="ld-section-title" id="tecnologia-title">IA avanzada aplicada<br>al <em>sector inmobiliario</em></h2>
+      <p class="ld-section-sub" style="margin-bottom:28px">TasaIA combina modelos de lenguaje de última generación, visión artificial y motores de valoración propietarios entrenados con datos del mercado inmobiliario europeo.</p>
+      <button class="ld-nav-btn ld-nav-register" style="font-size:13px;padding:12px 28px" onclick="ldScrollToForm('register')">Probar gratis →</button>
+    </div>
+    <div>
+      <ul class="ld-tech-list">
+        <li>
+          <span class="icon">🧠</span>
+          <div><strong>Modelos de lenguaje grandes (LLM)</strong><br>Análisis contextual de anuncios, extracción de información y generación de informes con IA generativa.</div>
+        </li>
+        <li>
+          <span class="icon">👁️</span>
+          <div><strong>Visión artificial (Computer Vision)</strong><br>Análisis de fotografías del inmueble para detectar estado de conservación, reforma, calidad de materiales, humedades y obsolescencia.</div>
+        </li>
+        <li>
+          <span class="icon">📍</span>
+          <div><strong>Motor de valoración microlocal</strong><br>Precios por calle exacta, no por barrio genérico. El sistema trabaja con radios de 200m y comparables de máxima proximidad.</div>
+        </li>
+        <li>
+          <span class="icon">⚙️</span>
+          <div><strong>Análisis multicapa propietario</strong><br>11 bloques de cálculo independientes: altura, luz, orientación, exteriores, distribución, reforma, calidad, edificio, microzona, ruido y corrección por imagen.</div>
+        </li>
+        <li>
+          <span class="icon">🔗</span>
+          <div><strong>Web scraping de portales en tiempo real</strong><br>Extracción de anuncios de Habitaclia, Pisos.com, Servihabitat, Immobiliare.it, BienIci y +40 portales verificados. Idealista y Fotocasa temporalmente sin disponibilidad técnica. Sin datos desactualizados.</div>
+        </li>
+        <li>
+          <span class="icon">🏛️</span>
+          <div><strong>Red de tasadores homologados</strong><br>Matching automático con tasadores colegiados activos por zona, especialidad, disponibilidad y mejor tarifa dentro del rango establecido.</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<hr class="ld-divider">
+
+<!-- ██ FAQ ████████████████████████████████████████████████████████████████ -->
+<section class="ld-section" id="faq" aria-labelledby="faq-title">
+  <div class="ld-section-label">Preguntas frecuentes</div>
+  <h2 class="ld-section-title" id="faq-title">Lo que más nos <em>preguntan</em></h2>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:32px">
+    <div class="ld-feat-card">
+      <h3 class="ld-feat-card-title">¿Es fiable la valoración de TasaIA?</h3>
+      <p class="ld-feat-card-desc">TasaIA trabaja con datos reales de mercado y modelos de valoración multicapa. El resultado es un rango de valor con nivel de confianza explícito. No es una tasación homologada, pero es la mejor referencia orientativa disponible en tiempo real.</p>
+    </div>
+    <div class="ld-feat-card">
+      <h3 class="ld-feat-card-title">¿Qué diferencia hay entre valoración y tasación homologada?</h3>
+      <p class="ld-feat-card-desc">La valoración de TasaIA es una referencia de mercado en tiempo real. La tasación homologada es emitida por un tasador colegiado, tiene validez legal y sirve para hipotecas, herencias o procesos judiciales.</p>
+    </div>
+    <div class="ld-feat-card">
+      <h3 class="ld-feat-card-title">¿Funciona para cualquier ciudad?</h3>
+      <p class="ld-feat-card-desc">TasaIA cubre actualmente más de 10 ciudades europeas incluyendo Barcelona, Madrid, Valencia, Málaga, Sevilla, Zaragoza, Bilbao, París, Berlín y Milán. La cobertura se amplía continuamente.</p>
+    </div>
+    <div class="ld-feat-card">
+      <h3 class="ld-feat-card-title">¿Cuánto cuesta una tasación homologada con TasaIA?</h3>
+      <p class="ld-feat-card-desc">El precio orientativo de una tasación homologada a través de nuestra red de tasadores está entre 150€ y 400€ según tipología y complejidad del inmueble. Muy por debajo del mercado habitual (250–500€).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ██ CTA FINAL ████████████████████████████████████████████████████████████ -->
+<section class="ld-cta" id="cta-final" aria-label="Llamada a la acción">
+  <div class="ld-cta-title">Negocia con datos reales.<br><em>Gana más en tu operación.</em></div>
+  <p class="ld-cta-sub">Empieza gratis. Sin tarjeta de crédito. Resultado en 60 segundos.</p>
+  <div class="ld-cta-actions">
+    <button class="ld-cta-btn ld-cta-primary" onclick="ldScrollToForm('register')">Crear cuenta gratuita →</button>
+    <button class="ld-cta-btn ld-cta-secondary" onclick="ldScrollToForm('login')">Ya tengo cuenta</button>
+  </div>
+  <div style="margin-top:20px;font-size:12px;color:var(--text3)">+412 usuarios activos · Asesor inmobiliario IA del vendedor · RGPD compliant</div>
+</section>
+
+<!-- ██ FOOTER ██████████████████████████████████████████████████████████████ -->
+<!-- ██ NEWSLETTER SIGNUP ██████████████████████████████████████████████████ -->
+<section style="background:linear-gradient(135deg,#0c0e14,#13151e);border-top:1px solid rgba(200,146,58,.15);padding:48px 40px;text-align:center" id="newsletter">
+  <div style="max-width:520px;margin:0 auto">
+    <div style="font-size:10px;color:#c8923a;text-transform:uppercase;letter-spacing:2px;font-weight:600;margin-bottom:10px">📰 NEWSLETTER SEMANAL</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-weight:600;color:#f0e8d4;margin:0 0 10px;line-height:1.2">Noticias inmobiliarias<br>cada martes en tu bandeja</h2>
+    <p style="font-size:14px;color:#b8c0d8;line-height:1.6;margin:0 0 24px">Precios de mercado, tipos hipotecarios, regulación del alquiler y oportunidades de inversión. Sin spam. Cancela cuando quieras.</p>
+    
+    <div id="nl-form-area">
+      <div style="display:flex;gap:10px;max-width:420px;margin:0 auto" id="nl-form">
+        <input type="email" id="nl-email" placeholder="tu-correo" autocomplete="email"
+          style="flex:1;background:rgba(255,255,255,.07);border:1px solid rgba(200,146,58,.25);color:#f0e8d4;padding:12px 16px;border-radius:9px;font-size:14px;font-family:'DM Sans',sans-serif;outline:none;min-width:0"
+          onfocus="this.style.borderColor='rgba(200,146,58,.6)'" onblur="this.style.borderColor='rgba(200,146,58,.25)'"
+          onkeydown="if(event.key==='Enter')subscribeNewsletter()">
+        <button onclick="subscribeNewsletter()" id="nl-btn"
+          style="padding:12px 22px;background:linear-gradient(135deg,#c8923a,#e8b252);color:#000;border:none;border-radius:9px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;font-family:'DM Sans',sans-serif">
+          Suscribirme →
+        </button>
+      </div>
+      <div id="nl-result" style="margin-top:12px;font-size:13px;display:none"></div>
+    </div>
+
+    <div style="margin-top:16px;font-size:11.5px;color:#6a7090">
+      <span>Cada martes · Solo noticias relevantes · Sin spam</span>
+    </div>
+  </div>
+</section>
+
+<footer class="ld-footer" role="contentinfo">
+  <div>
+    <div class="ld-footer-logo">TasaIA</div>
+    <div class="ld-footer-copy">© 2025 TasaIA · El asesor inmobiliario IA del vendedor</div>
+  </div>
+  <div class="ld-footer-links">
+    <a href="/legal">Términos</a>
+    <a href="/privacidad">Privacidad</a>
+    <a href="/cookies">Cookies</a>
+    <a href="mailto:hola@tasaia.com">Contacto</a>
+  </div>
+</footer>
+
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     APP PRINCIPAL
+══════════════════════════════════════════════════ -->
+<div id="app">
+<div id="bottom-nav"></div>
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="topbar-left">
+      <div class="top-logo" onclick="navigate('dashboard')">TasaIA</div>
+      <div class="top-pill" id="user-type-pill" onclick="showProfileSwitcher()" style="cursor:pointer" title="Cambiar perfil">
+        <div class="top-pill-dot prop" id="user-type-dot"></div>
+        <span id="user-type-label">Propietario</span>
+        <span style="font-size:9px;opacity:.6;margin-left:2px">▼</span>
+      </div>
+    </div>
+    <div class="topbar-nav" id="topbar-nav"></div>
+    <div class="topbar-right">
+      <div class="live-badge"><div class="auth-badge-dot"></div>En vivo</div>
+      <!-- LANG SWITCHER -->
+      <div style="position:relative" id="lang-switcher-wrap">
+        <button id="lang-btn" onclick="toggleLangMenu()" style="padding:4px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--line2);color:var(--text2);font-size:11px;cursor:pointer;font-family:'DM Sans',sans-serif;display:flex;align-items:center;gap:4px;white-space:nowrap">
+          🇪🇸 Español <span style="font-size:9px;opacity:.6">▼</span>
+        </button>
+                <div id="lang-menu" style="display:none;position:absolute;top:calc(100% + 6px);right:0;background:var(--deep);border:1px solid var(--line2);border-radius:10px;padding:4px;min-width:140px;z-index:500;box-shadow:0 8px 24px rgba(0,0,0,.4)">
+        </div>
+      </div>
+      <!-- THEME TOGGLE -->
+      <button id="theme-btn" onclick="toggleTheme()" title="Cambiar tema" style="padding:6px 8px;border-radius:8px;background:var(--surface);border:1px solid var(--line2);color:var(--text2);font-size:14px;cursor:pointer;line-height:1">☀️</button>
+      <div class="user-chip" onclick="navigate('settings')">
+        <div class="user-avatar" id="user-avatar-top">S</div>
+        <span id="user-email-top">usuario</span>
+      </div>
+      <button class="btn btn-ghost btn-sm" onclick="doLogout()" id="logout-btn">Salir</button>
+    </div>
+  </div>
+
+  <div class="shell">
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <div id="sidebar-content"></div>
+      <div class="sidebar-footer">
+        <div class="alex-mini" onclick="toggleAlex()">
+          <div class="alex-mini-avatar">🏠<div class="alex-online-dot"></div></div>
+          <div class="alex-mini-info">
+            <div class="alex-mini-name">Mr. House</div>
+            <div class="alex-mini-status" id="alex-mini-status">Agente IA · disponible</div>
+          </div>
+          <div class="alex-mini-icon">💬</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main" id="main-content">
+      <div class="loading-center"><div class="spinner"></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ALEX CHAT -->
+<button id="alex-btn" onclick="toggleAlex()">🏠<div id="alex-unread">1</div></button>
+<div id="alex-chat">
+  <div class="alex-chat-header">
+    <div class="alex-chat-avatar">🏠<div class="alex-online-dot" style="border-color:var(--deep)"></div></div>
+    <div class="alex-chat-info">
+      <div class="alex-chat-name">Mr. House</div>
+      <div class="alex-chat-sub">Agente IA · TasaIA</div>
+    </div>
+    <button class="alex-chat-close" onclick="toggleAlex()">×</button>
+  </div>
+  <div class="alex-msgs" id="alex-msgs"></div>
+  <div class="alex-actions" id="alex-actions"></div>
+  <div class="alex-input-row">
+    <label id="alex-upload-btn" title="Subir documento al Vault (0,50€)" style="width:30px;height:34px;border-radius:9px;background:var(--surface);border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;font-size:14px;transition:all .15s" onmouseenter="this.style.borderColor='var(--gold)'" onmouseleave="this.style.borderColor='var(--line2)'">
+      📎<input type="file" accept=".pdf,.jpg,.jpeg,.png,.heic,.doc,.docx" style="display:none" onchange="alexDocUpload(event)">
+    </label>
+    <input class="alex-input" id="alex-input" placeholder="Pregúntame lo que necesites..." onkeydown="if(event.key==='Enter')sendAlex()">
+    <button class="alex-send" onclick="sendAlex()">↑</button>
+  </div>
+</div>
+
+
+<script src="/boot/01-pre.js?v=70"></script>
+
+
+<script src="/boot/02-pre.js?v=70"></script>
+
+<script src="/app.js?v=70"></script>
+
+<script src="/boot/90-post.js?v=70"></script>
+
+<!-- PROFILE SWITCHER MODAL -->
+<div id="profile-switcher">
+  <div id="profile-switcher-backdrop" onclick="closeProfileSwitcher()"></div>
+  <div id="profile-switcher-menu" id="profile-switcher-menu">
+    <div class="ps-option" id="ps-propietario" onclick="switchProfile('propietario')">
+      <span class="ps-icon">🏠</span>
+      <span class="ps-name">Propietario</span>
+      <span class="ps-desc">Valora y gestiona tu piso</span>
+    </div>
+    <div class="ps-option" id="ps-comprador" onclick="switchProfile('comprador')">
+      <span class="ps-icon">🔍</span>
+      <span class="ps-name">Comprador</span>
+      <span class="ps-desc">Analiza anuncios e invierte</span>
+    </div>
+    <div class="ps-option" id="ps-profesional" onclick="switchProfile('profesional')" id="ps-profesional-btn" style="display:none">
+      <span class="ps-icon">🏢</span>
+      <span class="ps-name">Profesional</span>
+      <span class="ps-desc">Herramientas de agencia</span>
+    </div>
+  </div>
+</div>
+
+
+<script src="/boot/91-post.js?v=70"></script>
