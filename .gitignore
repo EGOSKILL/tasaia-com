@@ -1,0 +1,15 @@
+# dependencias
+node_modules/
+
+# salida del build (se regenera con `npm run build`)
+dist/
+
+# entornos y secretos — NUNCA commitear
+.env
+.env.*
+*.local
+.vercel/
+
+# sistema / editor
+.DS_Store
+*.log

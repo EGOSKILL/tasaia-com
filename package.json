@@ -1,0 +1,16 @@
+{
+  "name": "tasaia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TasaIA — asesor inmobiliario IA del vendedor (PWA)",
+  "type": "module",
+  "scripts": {
+    "build": "node build/build.mjs",
+    "build:dev": "MINIFY=false node build/build.mjs",
+    "dev": "MINIFY=false node build/build.mjs && npx serve dist -l 3000",
+    "clean": "rm -rf dist",
+    "check": "python3 scripts/pre-deploy-check.py dist/app.js"
+  },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "esbuild": "^0.21.5" }
+}
