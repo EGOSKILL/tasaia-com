@@ -24,7 +24,15 @@ function alexContext(view) {
 // ─── MARKDOWN RENDERER PARA MR. HOUSE ─────────────────────────────────────
 function alexMd(text) {
   if (!text) return ''
+  // SEGURIDAD: escapar HTML ANTES de aplicar el markdown. La salida del agente IA
+  // y los mensajes del usuario son datos no confiables; sin esto, un
+  // <img onerror=...> (p. ej. inducido por inyeccion de prompt en un documento
+  // subido) se ejecutaria con innerHTML y podria robar la sesion. El markdown de
+  // abajo solo inserta etiquetas controladas, asi que el formato se conserva.
   let html = String(text)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
 
   // Tables: detect blocks of | lines and convert
   html = html.replace(/((?:^\|.+\|\s*\n?)+)/gm, function(block) {
